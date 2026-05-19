@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108"
+    android:tint="#FFFFFF">
+    <!-- School/graduation cap icon centered in adaptive icon safe zone -->
+    <group
+        android:translateX="22"
+        android:translateY="22">
+        <path
+            android:fillColor="@android:color/white"
+            android:pathData="M32,18L5,30l27,12l27,-12L32,18zM5,30v16l27,12l27,-12V30L32,42L5,30z"/>
+    </group>
+</vector>
